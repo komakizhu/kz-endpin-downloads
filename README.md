@@ -4,6 +4,20 @@ KZ EndPin keeps a chosen device or Rack at the end of its Ableton Live track or 
 
 [Download the latest release](https://github.com/komakizhu/kz-endpin-downloads/releases/latest)
 
+## Live demos
+
+### MIDI Track
+
+![Adding Velocity on a MIDI track returns the pinned device to the end](docs/demos/midi-endpin.gif)
+
+### Audio Track
+
+![Adding Utility on an audio track returns the pinned Rack to the end](docs/demos/audio-endpin.gif)
+
+### Nested Rack Chain
+
+![Adding Utility inside a nested Rack returns the target to the end of that chain](docs/demos/rack-endpin.gif)
+
 ## Install
 
 Use Ableton Live 12 with Max for Live. The MIDI and Audio editions were checked in Live 12.3.5 on macOS.
