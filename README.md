@@ -6,7 +6,7 @@ KZ EndPin keeps a chosen device or Rack at the end of its Ableton Live track or 
 
 ## Live demos
 
-### MIDI Track
+### KZ Endpin MIDI
 
 ![Adding Velocity on a MIDI track returns the pinned device to the end](docs/demos/midi-endpin.gif)
 
