@@ -6,7 +6,7 @@ KZ EndPin keeps a chosen device or Rack at the end of its Ableton Live track or 
 
 ## Live demos
 
-### KZ Endpin MIDI
+### MIDI Track
 
 ![Adding Velocity on a MIDI track returns the pinned device to the end](docs/demos/midi-endpin.gif)
 
@@ -22,7 +22,7 @@ KZ EndPin keeps a chosen device or Rack at the end of its Ableton Live track or 
 
 Use Ableton Live 12 with Max for Live. The MIDI and Audio editions were checked in Live 12.3.5 on macOS.
 
-- **KZ EndPin.amxd** goes on an empty MIDI track, before an instrument, or inside a MIDI Effect Rack chain.
+- **KZ Endpin MIDI.amxd** goes on an empty MIDI track, before an instrument, or inside a MIDI Effect Rack chain.
 - **KZ EndPin Audio.amxd** goes on an audio track, after an instrument, or inside an Audio Effect Rack chain.
 
 Place the device and your target on the same track or inside the same Rack chain. Open **Target device** and select the device or Rack to pin. Select **Choose a device** to clear the selection.
